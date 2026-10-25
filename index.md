@@ -50,7 +50,7 @@ button = { text = "Репозиторий этой страницы", link="http
 
 Слово придумал `optozorax`, образовав его от двух слов: эмерджентность и эволюция. Про слово эмерджентность он впервые узнал в этом видео:
 
-{{ myyoutube(id="16W7c0mb-rE") }}
+{{ <myyoutube id="16W7c0mb-rE" /> }}
 
 _Википедия говорит:_ **Эмерджентность** в теории систем — появление у системы свойств, не присущих её элементам в отдельности; несводимость свойств системы к сумме свойств её компонентов.
 
@@ -122,7 +122,7 @@ _Википедия говорит:_ **Эмерджентность** в тео�
 
 ### Tierra
 
-{{ myyoutube(id="Wl5rRGVD0QI") }}
+{{ <myyoutube id="Wl5rRGVD0QI" /> }}
 
 [Tierra](https://en.wikipedia.org/wiki/Tierra_%28computer_simulation%29) - одна из самых первых симуляций искусственной жизни, в которой возникли паразиты и сложные формы.
 
@@ -149,7 +149,7 @@ TODO понять как это работает, потому что это к�
 
 ### Слепой часовщик
 
-{{ myyoutube(id="dN_6B1auRV4") }}
+{{ <myyoutube id="dN_6B1auRV4" /> }}
 
 Видео, сделанное изначально как камень в огород верующих, но нас оно интересует симуляцией эволюции. Здесь примечательно то что эта симуляция отличается от всех своей основой. Так же очень хорошо показаны графики развития различных типов существ.
 
@@ -160,7 +160,7 @@ TODO понять как это работает, потому что это к�
 
 ### Эволюция с мышцами
 
-{{ image(path="img/1.png") }}
+{{ <image path="img/1.png" /> }}
 
 Запустить можно на [официальном сайте](https://keiwan.itch.io/evolution).
 
@@ -186,13 +186,13 @@ TODO понять как это работает, потому что это к�
 
 **Вдохновлено Карлом Симсом:** да.
 
-{{ figure_start() }}
-{{ image(path="img/funny_muscles.png") }}
-{{ figure_end(caption="[Источник](https://twitter.com/enormepuissance/status/1256978403619745792)") }}
+{% <figure caption="[Источник](https://twitter.com/enormepuissance/status/1256978403619745792)"> %}
+{{ <image path="img/funny_muscles.png" /> }}
+{% </figure> %}
 
 ### Сражающиеся кружочки
 
-{{ myyoutube(id="u2t77mQmJiY") }}
+{{ <myyoutube id="u2t77mQmJiY" /> }}
 
 Всё понятно из видео (русских субтитров нету, учите английский!). Вот что не сказано в видео, а сказано на официальном сайте этого проекта, переведя французский через гугл-переводчик:
 
@@ -217,11 +217,11 @@ TODO понять как это работает, потому что это к�
 
 **Способ обучения:** генетический алгоритм
 
-{{ image(path="img/fight_circles.png") }}
+{{ <image path="img/fight_circles.png" /> }}
 
 ### Машинки на произвольных нейронных сетях
 
-{{ myyoutube(id="5lJuEW-5vr8") }}
+{{ <myyoutube id="5lJuEW-5vr8" /> }}
 
 Здесь прямо на видео показывается текущая нейросеть машинки, видно что входами являются расстояния от глаз, а выходами - скорость движения и угол поворота.
 
@@ -233,7 +233,7 @@ TODO понять как это работает, потому что это к�
 
 ### Learn 2D Stick
 
-{{ image(path="img/learn_2d_stick.png") }}
+{{ <image path="img/learn_2d_stick.png" /> }}
 
 Здесь представлены существа из линий с мышцами, которые обучаются ходить, прыгать итд. 
 
@@ -247,7 +247,7 @@ TODO понять как это работает, потому что это к�
 
 Программа имеет богатый интерфейс и кучу настроек, пожалуй самая продвинутая из всех здесь представленных. Вот видео, которое способна генерировать эта программа.
 
-{{ myyoutube(id="xcIBoPuNIiw") }}
+{{ <myyoutube id="xcIBoPuNIiw" /> }}
 
 Её можно скачать [здесь](https://miorsoft.github.io/Site/index.html).
 
@@ -265,7 +265,7 @@ TODO понять как это работает, потому что это к�
 
 Его первая и главная работа:
 
-{{ myyoutube(id="SfEZSyvbj2w") }}
+{{ <myyoutube id="SfEZSyvbj2w" /> }}
 
 В видео выше не происходит прямого программирования алгоритма эволюции или генетического алгоритма, а он возникает автоматически за счёт среды. Это называется "естественный отбор". 
 
@@ -273,47 +273,47 @@ TODO понять как это работает, потому что это к�
 
 Есть продолжения данной жизни:
 
-{{ myyoutube(id="PCx228KcOow") }}
+{{ <myyoutube id="PCx228KcOow" /> }}
 
-{{ myyoutube(id="jXa5IASmlkg") }}
+{{ <myyoutube id="jXa5IASmlkg" /> }}
 
-{{ myyoutube(id="yCwttjIkxLs") }}
+{{ <myyoutube id="yCwttjIkxLs" /> }}
 
 Так же этот материал есть в виде [статьи на Хабре](https://habr.com/ru/post/418545/).
 
 Вот так выглядит этот мир:
 
-{{ image(path="img/foo52ru2.png") }}
+{{ <image path="img/foo52ru2.png" /> }}
 
 А это он же, но показывается величина энергии:
 
-{{ image(path="img/foo52ru3.png") }}
+{{ <image path="img/foo52ru3.png" /> }}
 
 #### Симуляция деревьев
 
-{{ image(path="img/foo52ru1.png") }}
+{{ <image path="img/foo52ru1.png" /> }}
 
 В последнее время он занимается симуляцией жизни на основе деревьев.
 
-{{ myyoutube(id="WTh-gNZxTM8") }}
+{{ <myyoutube id="WTh-gNZxTM8" /> }}
 
-{{ myyoutube(id="vv7R1J-qe1c") }}
+{{ <myyoutube id="vv7R1J-qe1c" /> }}
 
-{{ myyoutube(id="ZhcsoK91tyI") }}
+{{ <myyoutube id="ZhcsoK91tyI" /> }}
 
 И этот материал есть в текстовом виде [на Дзене.](https://zen.yandex.ru/media/id/5d9846210ce57b00ae024387/evoliuciia-cifrovyh-derevev-5e633082699c9613543b0536)
 
 #### Эволюция змейки
 
-{{ myyoutube(id="dXcIf5YwaUQ") }}
+{{ <myyoutube id="dXcIf5YwaUQ" /> }}
 
-{{ myyoutube(id="P9w7nFLEAhg") }}
+{{ <myyoutube id="P9w7nFLEAhg" /> }}
 
-{{ myyoutube(id="n-KDlkv__B8") }}
+{{ <myyoutube id="n-KDlkv__B8" /> }}
 
 ### SnakeAI
 
-{{ myyoutube(id="zIkBYwdkuTk") }}
+{{ <myyoutube id="zIkBYwdkuTk" /> }}
 
 Автор обучает нейронную сеть играть в змейку. На вход подаются сигналы от зрения: расстояние до еды, стены, собственного тела; итого 24 входа. На выход просто в какую сторону двигаться.
 
@@ -327,7 +327,7 @@ TODO понять как это работает, потому что это к�
 
 Проблема практически всех реализаций эволюции змейки в том что змейка не может помнить куда она ходила до этого и какую форму своего тела выстроила. А значит она выстаивает своё тело либо чтобы как можно быстрее прийти к еде, либо по одному паттерну. Но она вряд ли сможет выстраивать своё тело достаточно разумно, когда поглотит слишком много еды, и её тело будет занимать 90% поля. Увидеть как должна играть змейка в идеале можно здесь:
 
-{{ myyoutube(id="kZr8sR9Gwag") }}
+{{ <myyoutube id="kZr8sR9Gwag" /> }}
 
 Простая нейросеть без памяти не способна победить таким образом.
 
@@ -345,9 +345,9 @@ TODO понять как это работает, потому что это к�
 * Фиолетовые подталкивают машинку, когда она застряла
 * Зелёные дают скорости
 
-{{ image(path="img/tallensy1.jpg") }}
+{{ <image path="img/tallensy1.jpg" /> }}
 
-{{ image(path="img/tallensy2.jpg") }}
+{{ <image path="img/tallensy2.jpg" /> }}
 
 ### Амёбы
 
@@ -362,9 +362,9 @@ TODO рассказать
 ```
 
 ### Cephalopods
-{{ figure_start() }}
-{{ image(path="img/Cephalopods.png") }}
-{{ figure_end(caption="[Источник](https://jobtalle.com/Cephalopods/)") }}
+{% <figure caption="[Источник](https://jobtalle.com/Cephalopods/)"> %}
+{{ <image path="img/Cephalopods.png" /> }}
+{% </figure> %}
 
 [Статья](https://jobtalle.com/neuroevolution_in_squids.html) об этом.
 
@@ -392,7 +392,7 @@ TODO рассказать
 
 ### Работа Карла Симса
 
-{{ myyoutube(id="2ZJijzzJzWU") }}
+{{ <myyoutube id="2ZJijzzJzWU" /> }}
 
 Шедевральная работа, сделанная в 1994 году! `optozorax` делал обзор на эту работу, где можно найти ссылки на оригиналы, и множество идей по улучшению:
 
@@ -402,7 +402,7 @@ TODO рассказать
 
 ### Flexible Muscle-Based Locomotion for Bipedal Creatures
 
-{{ myyoutube(id="pgaEE27nsQw") }}
+{{ <myyoutube id="pgaEE27nsQw" /> }}
 
 Классика. Здесь при помощи эволюционного алгоритма находится такое управление мышцами для этих сложных существ, чтобы они красиво и стабильно ходили. Для поиска оптимального решения используется алгоритм CMA-ES.
 
@@ -410,7 +410,7 @@ TODO рассказать
 
 Именно отсюда пришёл тот самый мем, где в идущего человека кинули большой куб:
 
-{{ image(path="img/flexible_muscles.png") }}
+{{ <image path="img/flexible_muscles.png" /> }}
 
 [Научная работа](https://www.goatstream.com/research/papers/SA2013/SA2013.pdf), где всё это описывается более подробно. Они использовали алгоритм [CMA-ES](#cma-es), который обещает быть очень крутым.
 
@@ -420,15 +420,15 @@ TODO рассказать
 
 Интересно то, что у него эволюция стала идти лучше, когда он добавил скрещивание.
 
-{{ myyoutube(id="JaPwn-pvHTs") }}
+{{ <myyoutube id="JaPwn-pvHTs" /> }}
 
-{{ myyoutube(id="v5f6fz3a9Ho") }}
+{{ <myyoutube id="v5f6fz3a9Ho" /> }}
 
 ### Framsticks
 
-{{ figure_start() }}
-{{ image(path="img/framsticks.jpg") }}
-{{ figure_end(caption="[Источник](http://www.framsticks.com/)") }}
+{% <figure caption="[Источник](http://www.framsticks.com/)"> %}
+{{ <image path="img/framsticks.jpg" /> }}
+{% </figure> %}
 
 ```
 TODO изучить
@@ -436,7 +436,7 @@ TODO изучить
 
 ### Polyworld
 
-{{ myyoutube(id="_m97_kL4ox0") }}
+{{ <myyoutube id="_m97_kL4ox0" /> }}
 
 Существа, аналогичные тому какие были в видео Карла Симса. Их засунули в одно место, чтобы они пытались выжить. То есть оставили развитие на естественный отбор. Вдохновлялись работой Карла Симса.
 
@@ -446,9 +446,9 @@ TODO изучить
 
 ## Комикс
 
-{{ figure_start() }}
-{{ image(path="img/eye-evolution-preview.png") }}
-{{ figure_end(caption="[Большая версия](img/eye-evolution.jpeg)") }}
+{% <figure caption="[Большая версия](img/eye-evolution.jpeg)"> %}
+{{ <image path="img/eye-evolution-preview.png" /> }}
+{% </figure> %}
 
 Довольно простой, но большой комикс, где хорошо рассказывают про то как потенциально мог возникнуть глаз и уже замеченные подтверждения эволюции.
 
@@ -458,9 +458,9 @@ TODO изучить
 
 Игра, показывающая как развивается доверие между людьми, много используется визуализация этого процесса, и объясняется на примере теории игр.
 
-{{ figure_start() }}
-{{ image(path="img/trust_evolution.png") }}
-{{ figure_end(caption="[Источник](https://notdotteam.github.io/trust/)") }}
+{% <figure caption="[Источник](https://notdotteam.github.io/trust/)"> %}
+{{ <image path="img/trust_evolution.png" /> }}
+{% </figure> %}
 
 ## Видовое разнообразие в реальном мире
 
@@ -476,9 +476,9 @@ TODO изучить
 
 ## Почему у реальной эволюции получается так легко подстраиваться
 
-{{ figure_start() }}
-{{ image(path="img/habr3.jpg") }}
-{{ figure_end(caption="[Источник](https://habr.com/ru/post/370321/)") }}
+{% <figure caption="[Источник](https://habr.com/ru/post/370321/)"> %}
+{{ <image path="img/habr3.jpg" /> }}
+{% </figure> %}
 
 Краткая суть статьи: эволюция в реальном мире делает своих существ избыточными, у них слишком много всего "лишнего", что позволяет быстро адаптироваться к изменяющимся условиям.
 
@@ -486,7 +486,7 @@ TODO изучить
 
 ## Видео от ПостНауки
 
-{{ myyoutube(id="tGNDQvNND2c") }}
+{{ <myyoutube id="tGNDQvNND2c" /> }}
 
 В этом видео он упомянул две интересные вещи:
 1. [Клеточный автомат фон Неймана](#avtomat-fon-neimana), который умеет самореплицироваться (?).
@@ -612,9 +612,9 @@ TODO изучить
 
 А картинки ниже для привлечения внимания:
 
-{{ image(path="img/graph1.png") }}
+{{ <image path="img/graph1.png" /> }}
 
-{{ image(path="img/graph2.png") }}
+{{ <image path="img/graph2.png" /> }}
 
 ## Шум
 
@@ -658,7 +658,7 @@ TODO изучить
 
 [Страница](http://www.cmap.polytechnique.fr/~nikolaus.hansen/cmaesintro.html) с туториалами и исходниками на разных языках.
 
-{{ myyoutube(id="Z458X7QxccY") }}
+{{ <myyoutube id="Z458X7QxccY" /> }}
 
 [Слайды](http://www.cmap.polytechnique.fr/~nikolaus.hansen/gecco2012-CMA-ES-tutorial.pdf) из видео выше.
 
@@ -682,17 +682,17 @@ TODO изучить
 
 #### Про генетический алгоритм
 
-{{ myyoutube(id="NyRHlzkGZ6Q") }}
+{{ <myyoutube id="NyRHlzkGZ6Q" /> }}
 
 Неплохая лекция про генетические алгоритмы. Не уверен насколько годное видео, потому что я его смотрел давно, когда был маленький, тогда мне понравилось, а щас кажется что там всё не очень хорошо.
 
 #### Практика реализации генетических алгоритмов
 
-{{ myyoutube(id="OMkCWX5NihA") }}
+{{ <myyoutube id="OMkCWX5NihA" /> }}
 
 Этот видос слабоват, мало чего понятно, можно не смотреть. Но вот вторая часть хороша:
 
-{{ myyoutube(id="S1ADSNWyKwQ") }}
+{{ <myyoutube id="S1ADSNWyKwQ" /> }}
 
 Благодаря этому видео я узнал зачем и как нужно скрещивавние, поэтому к просмотру обязательно. Там он на примере показывает что скрещивание в виде перемешки вещественных чисел хорошо работает только для близких особей, а для далёких не имеет смысла.
 
@@ -730,7 +730,7 @@ TODO изучить
 
 ### Физика
 
-{{ myyoutube(id="T7w7QuYa4SQ") }}
+{{ <myyoutube id="T7w7QuYa4SQ" /> }}
 
 Вы помните что можно составить граф вычислений и для любой формулы вычислять градиент за `O(1)`. Авторы данной работы сделали то же самое, только для физики. Соответственно их существа в симулируемой среде могут обучаться напрямую, без всяких костылей в виде Reinforcement Learning. И решение будет находиться очень быстро.
 
@@ -742,7 +742,7 @@ TODO изучить
 
 **Рей-трейсинг** - это метод для рендеринга трёхмерных объектов на изображение.
 
-{{ myyoutube(id="tGJ4tEwhgo8") }}
+{{ <myyoutube id="tGJ4tEwhgo8" /> }}
 
 В данном видео авторы сделали такой рей-трейсинг, у которого можно дёшево брать градиент при помощи обратного распространения ошибки, благодаря чему можно легко подбирать параметры для материалов и внешнего вида, чтобы объект стал похож на то что вам нужно.
 
@@ -752,13 +752,13 @@ TODO изучить
 
 В видео показывается как раз пример написания такой дифференцируемой программы на языке Julia с некоторым фреймворком:
 
-{{ myyoutube(id="YVABTDrQ0eQ") }}
+{{ <myyoutube id="YVABTDrQ0eQ" /> }}
 
 И обзорная статья:
 
-{{ figure_start() }}
-{{ image(path="img/differentiable_probabilistic.jpg") }}
-{{ figure_end(caption="[Источник](https://pathmind.com/wiki/differentiableprogramming)") }}
+{% <figure caption="[Источник](https://pathmind.com/wiki/differentiableprogramming)"> %}
+{{ <image path="img/differentiable_probabilistic.jpg" /> }}
+{% </figure> %}
 
 # Нейронные сети
 
@@ -766,7 +766,7 @@ TODO изучить
 
 Чувак объяснил за одну минуту:
 
-{{ myyoutube(id="rEDzUT3ymw4") }}
+{{ <myyoutube id="rEDzUT3ymw4" /> }}
 
 А вот очень долгие видео от 3Blue1Brown, там есть русские субтитры:
 
@@ -774,9 +774,9 @@ TODO изучить
 
 ## WANN
 
-{{ figure_start() }}
-{{ image(path="img/wann.png") }}
-{{ figure_end(caption="[Источник](https://weightagnostic.github.io/)") }}
+{% <figure caption="[Источник](https://weightagnostic.github.io/)"> %}
+{{ <image path="img/wann.png" /> }}
+{% </figure> %}
 
 Здесь представлен способ получения нейросети, которой не особо важно какие веса. Работа нейросети задаётся с помощью её структуры и различных функций активации в каждом индивидуальном нейроне.
 
@@ -790,7 +790,7 @@ TODO изучить
 
 ## Атака на нейросеть
 
-{{ myyoutube(id="u5wtoH0_KuA") }}
+{{ <myyoutube id="u5wtoH0_KuA" /> }}
 
 Знаете же все эти атаки на нейросети, когда подменяют один пиксель, или добавляют шума, и получается совершенно другой результат? Так вот, здесь сделали тоже самое, только для двух борящихся агентов. Красный агент полностью знает нейросеть синего и обучается так, чтобы "гипнотизировать" синего на проигрышные действия. Ведь синий как-то получает информацию о состоянии тела красного, и поэтому он может своим телом воздействовать на его нейросеть. 
 
@@ -798,7 +798,7 @@ TODO изучить
 
 ## Управление существом
 
-{{ myyoutube(id="qwAiLBPEt_k") }}
+{{ <myyoutube id="qwAiLBPEt_k" /> }}
 
 Там не только создают такую нейросеть, которой можно управлять, но ещё и имитируют движения при помощи GAN, движения выглядят как будто они симулируются физикой, но на самом деле это не так.
 
@@ -806,9 +806,9 @@ TODO изучить
 
 Я написал статью о нейросети с произвольными связями, прямо как в видео с машинками:
 
-{{ figure_start() }}
-{{ image(path="../../p/arbitrary-nn/arbitrary_nn_white_background.png") }}
-{{ figure_end(caption="[Источник](https://optozorax.github.io/arbitrary-nn)") }}
+{% <figure caption="[Источник](https://optozorax.github.io/arbitrary-nn)"> %}
+{{ <image path="../../p/arbitrary-nn/arbitrary_nn_white_background.png" /> }}
+{% </figure> %}
 
 # ИИ
 
@@ -839,9 +839,9 @@ TODO изучить
 
 **AlphaStar** - это программа, использующая нейросети, играющая в StarCraft 2, наследующая идеи AlphaGo. В следующих видео представлена критика поведения этой программы с точки зрения профессионального игрока:
 
-{{ myyoutube(id="FFJRd9l6kW4") }}
+{{ <myyoutube id="FFJRd9l6kW4" /> }}
 
-{{ myyoutube(id="lzR8zqGHEWo") }}
+{{ <myyoutube id="lzR8zqGHEWo" /> }}
 
 Например в одном видео было показано как AlphaStar строит стенку таким образом, что через неё проходят юниты, то есть смысла в стенке нету. Человеку очевидно, что через стенку никто не должен проходить, потому что это взято из нашего жизненного опыта.
 
@@ -849,17 +849,17 @@ TODO изучить
 
 Интересная статья, адекватно рассматривающая проблемы современного подхода с глубоким обучением.
 
-{{ figure_start() }}
-{{ image(path="img/critics.jpg") }}
-{{ figure_end(caption="[Источник](https://habr.com/ru/post/371179/)") }}
+{% <figure caption="[Источник](https://habr.com/ru/post/371179/)"> %}
+{{ <image path="img/critics.jpg" /> }}
+{% </figure> %}
 
 # Клеточные автоматы
 
 ## Автомат, восстанавливающийся в картинку
 
-{{ figure_start() }}
-{{ image(path="img/regenerating.png") }}
-{{ figure_end(caption="[Источник](https://distill.pub/2020/growing-ca/)") }}
+{% <figure caption="[Источник](https://distill.pub/2020/growing-ca/)"> %}
+{{ <image path="img/regenerating.png" /> }}
+{% </figure> %}
 
 Данный автомат работает на основе нейросети.
 
@@ -867,7 +867,7 @@ TODO изучить
 
 [Ссылка на Вики](https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82_%D1%84%D0%BE%D0%BD_%D0%9D%D0%B5%D0%B9%D0%BC%D0%B0%D0%BD%D0%B0). 
 
-{{ image(path="img/VonNeumann_CA_demo.gif") }}
+{{ <image path="img/VonNeumann_CA_demo.gif" /> }}
 
 Согласно [видео от ПостНауки](#video-ot-postnauki) в данном автомате можно закодировать объект, который способен создавать копию самого себя, он должен состоять из нескольких элементов:
 * Набор инструкций
@@ -892,9 +892,9 @@ TODO изучить
 
 При таких правилах появления и исчезновения клеток автомат почему-то копирует всё изображение что ему дали:
 
-{{ figure_start() }}
-{{ image(path="img/copier.jpg") }}
-{{ figure_end(caption="[Источник](https://t.me/emergevolution/847)") }}
+{% <figure caption="[Источник](https://t.me/emergevolution/847)"> %}
+{{ <image path="img/copier.jpg" /> }}
+{% </figure> %}
 
 Можно посмотреть видео как это работает в [telegram:emergevolution/853](https://t.me/emergevolution/853)
 
@@ -961,15 +961,15 @@ funcResult(input) = func(input) * 0.9 + funcMutated(input) * 0.1 -> output
 
 ### Цепляться за 2D пространство
 
-{{ myyoutube(id="SBGA2ytJ0DU") }}
+{{ <myyoutube id="SBGA2ytJ0DU" /> }}
 
 ### Обучение нейросетей блоками
 
 Идея из моей статьи:
 
-{{ figure_start() }}
-{{ image(path="../../p/evolution-virtual-creatures/combined_brain.png") }}
-{{ figure_end(caption="[Источник](https://optozorax.github.io/evolved-virtual-creatures#%D0%BC%D0%BE%D1%8F-%D0%B8%D0%B4%D0%B5%D1%8F-%D0%BE%D0%B1-%D0%BE%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BC%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D1%85-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87)") }}
+{% <figure caption="[Источник](https://optozorax.github.io/evolved-virtual-creatures#%D0%BC%D0%BE%D1%8F-%D0%B8%D0%B4%D0%B5%D1%8F-%D0%BE%D0%B1-%D0%BE%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BC%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2-%D0%BE%D1%82-%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D1%85-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87)"> %}
+{{ <image path="../../p/evolution-virtual-creatures/combined_brain.png" /> }}
+{% </figure> %}
 
 Пример на основе обучения "человека": если нам надо сделать так, чтобы 3D человек научился ходить на двух ногах, то мы знаем что ходит он не падая, тогда надо сначала обучить какой-то блок: _держать равновесие_. Можно ставить этого человека в вертикальную позицию с ногами, смещёнными в сторону, с скоростью, и заставлять либо сохранять равновесие, либо приходить в положение где это равновесие сохраняется.
 
@@ -979,7 +979,7 @@ funcResult(input) = func(input) * 0.9 + funcMutated(input) * 0.1 -> output
 
 ### Типизация для генов-программ
 
-{{ image(path="img/duck_genes.jpg") }}
+{{ <image path="img/duck_genes.jpg" /> }}
 
 В реальных организмах белковые структуры взаимодействуют между собой за счёт того что они обладают определённой формой, которая подходит как ключ к замку. В видео про [Tierra](#tierra) на пятой минуте предлагают делать то же самое, только для компьютерных программ. Нужно делать для них форму, чтобы разные программы можно было соединять между собой как гены.
 
@@ -1012,21 +1012,21 @@ funcResult(input) = func(input) * 0.9 + funcMutated(input) * 0.1 -> output
 
 Картинка для привлечения внимания: здесь создавали форму и нейросеть существа, чтобы оно выше прыгало. Но эволюция пошла самым простым путём и она создала существо, которое просто падает с огромной высоты (за счёт своего тела), благодаря чему создавался эффект прыжка, и оно выживало лучше остальных. При нажатии на картинку вы попадёте на pdf'ку статьи откуда это взято.
 
-{{ figure_start() }}
-{{ image(path="img/anecdotes.png") }}
-{{ figure_end(caption="[Источник](https://t.me/emergevolution/432)") }}
+{% <figure caption="[Источник](https://t.me/emergevolution/432)"> %}
+{{ <image path="img/anecdotes.png" /> }}
+{% </figure> %}
 
 ## Профессиональная деформация Data Scientist'ов
 
-{{ figure_start() }}
-{{ image(path="img/habr2.jpg") }}
-{{ figure_end(caption="[Источник](https://habr.com/ru/company/ods/blog/447362/)") }}
+{% <figure caption="[Источник](https://habr.com/ru/company/ods/blog/447362/)"> %}
+{{ <image path="img/habr2.jpg" /> }}
+{% </figure> %}
 
 ## Хаки эволюции в реальном мире
 
-{{ figure_start() }}
-{{ image(path="img/habr1.jpg") }}
-{{ figure_end(caption="[Источник](https://habr.com/ru/post/254473/)") }}
+{% <figure caption="[Источник](https://habr.com/ru/post/254473/)"> %}
+{{ <image path="img/habr1.jpg" /> }}
+{% </figure> %}
 
 ## Сильный ИИ никогда не будет создан
 
@@ -1046,7 +1046,7 @@ funcResult(input) = func(input) * 0.9 + funcMutated(input) * 0.1 -> output
 5. ????
 6. PROFIT!!!
 
-{{ image(path="img/meme1.jpg") }}
+{{ <image path="img/meme1.jpg" /> }}
 
 А сама статья не очень ИМХО, можно почитать: [telegram:emergevolution/739](https://t.me/emergevolution/739).
 
